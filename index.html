@@ -258,7 +258,7 @@ body {
     
     <div class="beslismoment actief" data-stap="1">
       <h3>De basiskeuze: alleen of samen?</h3>
-      <p class="beslismoment-context">Dit bepaalt direct 50% van je opties.</p>
+      <p class="beslismoment-context">Dit bepaalt direct een groot deel van je opties.</p>
       <div class="keuze-opties">
         <button class="keuze" data-antwoord="solo">
           Ik onderneem alleen
@@ -277,7 +277,7 @@ body {
       <div class="keuze-opties">
         <button class="keuze" data-antwoord="diensten">
           Dienstverlening of advies
-          <span class="keuze-detail">Consulting, IT, creatief werk, coaching</span>
+          <span class="keuze-detail">Adviesdiensten, IT, creatief werk, coaching</span>
         </button>
         <button class="keuze" data-antwoord="handel">
           Handel of ambacht
@@ -292,7 +292,7 @@ body {
 
     <div class="beslismoment" data-stap="3">
       <h3>Groeiambitie: blijf je klein of wil je opschalen?</h3>
-      <p class="beslismoment-context">Be honest — niet iedereen wil een imperium bouwen.</p>
+      <p class="beslismoment-context">Wees eerlijk: niet iedereen wil een imperium bouwen.</p>
       <div class="keuze-opties">
         <button class="keuze" data-antwoord="klein">
           Bewust kleinschalig
@@ -330,15 +330,15 @@ body {
 
     <div class="beslismoment" data-stap="5">
       <h3>Sociale zekerheid: TNS of assimilé salarié?</h3>
-      <p class="beslismoment-context">Cruciaal verschil met Nederland: je sociale regime hangt af van je rechtsvorm.</p>
+      <p class="beslismoment-context">Cruciaal verschil met Nederland: je sociale regime hangt af van je rechtsvorm. Wil je weten wat dit in euro's betekent? Reken het na in de <a href="https://mon-entreprise.urssaf.fr/" target="_blank" rel="noopener">officiële simulator van de URSSAF</a>.</p>
       <div class="keuze-opties">
         <button class="keuze" data-antwoord="tns">
           Lagere lasten, basisdekking (TNS)
-          <span class="keuze-detail">±45% sociale lasten, beperktere dekking</span>
+          <span class="keuze-detail">Lagere sociale lasten, beperktere dekking</span>
         </button>
         <button class="keuze" data-antwoord="salarie">
           Werknemersdekking accepteren
-          <span class="keuze-detail">±65-70% lasten, uitgebreidere rechten</span>
+          <span class="keuze-detail">Hogere sociale lasten, meer bescherming</span>
         </button>
         <button class="keuze" data-antwoord="onzeker">
           Weet ik nog niet
@@ -377,7 +377,7 @@ body {
   </div>
 
   <div class="disclaimer">
-    Deze analyse is een eerste oriëntatie. Bespreek je specifieke situatie altijd met een Franse accountant of jurist voordat je definitieve keuzes maakt.
+    Deze analyse is een eerste oriëntatie. Voor bedragen aan sociale lasten gebruik je de <a href="https://mon-entreprise.urssaf.fr/" target="_blank" rel="noopener">officiële simulator van de URSSAF</a>. Bespreek je specifieke situatie altijd met een Franse accountant of jurist voordat je definitieve keuzes maakt.
   </div>
 
 </div>
@@ -464,11 +464,11 @@ const rechtsvormInfo = {
     kernpunten: [
       'Opstarten binnen enkele dagen via Guichet Unique',
       'Sinds 2022 automatische scheiding privé/zakelijk vermogen',
-      'TNS sociaal regime: lagere lasten (±45%), basisdekking',
+      'TNS sociaal regime: lagere sociale lasten, basisdekking',
       'Optie voor micro-entreprise regime bij lage omzet',
       'Eenvoudige boekhouding, geen jaarrekening publicatie'
     ],
-    waaromNiet: 'Lastig om investeerders aan te trekken, geen mogelijkheid tot salary split voor belastingoptimalisatie, minder geschikt bij substantiële investeringen of risico\'s.',
+    waaromNiet: 'Lastig om investeerders aan te trekken, geen mogelijkheid om het inkomen te verdelen tussen loon en winstuitkering voor belastingvoordeel, minder geschikt bij substantiële investeringen of risico\'s.',
     wanneerWel: 'Perfecte start voor dienstverleners, adviseurs, kleine handel zonder grote investeringen.'
   },
   
@@ -480,24 +480,24 @@ const rechtsvormInfo = {
       'Keuze tussen IR (inkomstenbelasting) of IS (vennootschapsbelasting)',
       'TNS regime: redelijke lasten met goede dekking',
       'Makkelijk om te zetten naar SARL bij groei',
-      'Professionele uitstraling voor B2B'
+      'Professionele uitstraling richting zakelijke klanten'
     ],
-    waaromNiet: 'Complexere oprichting (statuten, publicatie), jaarrekening verplicht, hogere kosten dan EI, dividenden onder TNS regime minder voordelig.',
-    wanneerWel: 'Bij substantiële investeringen, B2B focus, toekomstplannen met partners.'
+    waaromNiet: 'Complexere oprichting (statuten, publicatie), jaarrekening verplicht, hogere kosten dan EI, winstuitkeringen (dividend) onder het TNS-regime minder voordelig.',
+    wanneerWel: 'Bij substantiële investeringen, focus op zakelijke klanten, toekomstplannen met partners.'
   },
 
   'SASU': {
     naam: 'SASU (Société par Actions Simplifiée Unipersonnelle)',
-    uitleg: 'Maximum flexibiliteit en werknemersstatus voor de ondernemer. Populair bij tech-startups en groeibedrijven.',
+    uitleg: 'Maximum flexibiliteit en werknemersstatus voor de ondernemer. Populair bij startende technologiebedrijven en groeibedrijven.',
     kernpunten: [
       'Assimilé salarié: werknemersdekking (maar duurder)',
-      'Volledige vrijheid in statuten en governance',
-      'Dividenden zonder sociale lasten (anders dan EURL)',
+      'Volledige vrijheid in statuten en bestuur',
+      'Dividend wordt anders belast dan salaris (anders dan bij de EURL)',
       'Aantrekkelijk voor investeerders',
       'Eenvoudig om te zetten naar SAS'
     ],
-    waaromNiet: 'Hoge sociale lasten op salaris (65-70%), complexe administratie, overkill voor kleine activiteiten, geen werkloosheidsverzekering ondanks werknemersstatus.',
-    wanneerWel: 'Bij groeistrategie, need voor investeerders, salary/dividend optimalisatie.'
+    waaromNiet: 'Hogere sociale lasten op salaris, complexe administratie, meer dan nodig voor kleine activiteiten, geen werkloosheidsverzekering ondanks werknemersstatus.',
+    wanneerWel: 'Bij groeistrategie, behoefte aan investeerders, afweging tussen loon en dividend.'
   },
 
   'SARL': {
@@ -516,16 +516,16 @@ const rechtsvormInfo = {
 
   'SAS': {
     naam: 'SAS (Société par Actions Simplifiée)',
-    uitleg: 'De moderne vennootschapsvorm met maximale flexibiliteit. Standaard voor scale-ups en investeerders.',
+    uitleg: 'De moderne vennootschapsvorm met maximale flexibiliteit. Standaard voor snelgroeiende bedrijven en investeerders.',
     kernpunten: [
       'Volledige contractsvrijheid in statuten',
       'Verschillende soorten aandelen mogelijk',
       'Président = assimilé salarié status',
-      'Aantrekkelijk voor venture capital',
-      'Moderne governance opties'
+      'Aantrekkelijk voor risicokapitaal',
+      'Moderne bestuursopties'
     ],
     waaromNiet: 'Complexe oprichting, hoge juridische kosten, alleen zinvol met meerdere partijen of investeerders, substantiële administratieve last.',
-    wanneerWel: 'Meerdere founders, investeerders, internationale ambities, complexe aandeelhoudersstructuren.'
+    wanneerWel: 'Meerdere oprichters, investeerders, internationale ambities, complexe aandeelhoudersstructuren.'
   }
 };
 
